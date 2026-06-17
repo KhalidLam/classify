@@ -1,0 +1,19 @@
+# Binaries
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go build cache
+*.test
+*.out
+
+# Environment — never commit real keys
+.env
+
+# Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
